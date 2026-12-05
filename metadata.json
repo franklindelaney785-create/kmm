@@ -1,0 +1,6 @@
+{
+  "name": "MASK & MINGLE LLC",
+  "description": "MASK & MINGLE LLC is a luxury mobile spa party experience bringing hands-on skincare, facial masks, body scrub bars, and guided self-care directly to your gathering in the San Francisco Bay Area.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

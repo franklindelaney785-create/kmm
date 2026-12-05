@@ -1,0 +1,1543 @@
+# MASK & MINGLE LLC
+## MASTER WEBSITE DESIGN & DEVELOPMENT PROMPT
+### Luxury Mobile Spa Experience | Awwwards-Level Digital Experience | 2026
+
+---
+
+# 01. PROJECT OVERVIEW
+
+Create an exceptionally premium, visually immersive, sophisticated, and conversion-focused website for MASK & MINGLE LLC.
+
+MASK & MINGLE is a luxury mobile spa party experience brand that brings skincare, relaxation, beauty education, self-care, and social connection directly to customers.
+
+This is NOT a conventional beauty salon website.
+This is NOT a generic medical spa website.
+This is NOT a basic spa booking template.
+This is NOT a typical pink feminine beauty website.
+
+The website must communicate a distinctive lifestyle experience.
+
+The brand should feel like a combination of:
+
+- An exclusive luxury skincare brand.
+- A sophisticated boutique spa.
+- A premium lifestyle and wellness brand.
+- An elegant social experience.
+- A professional skincare education platform.
+
+The final result should feel like a website designed by an internationally recognized digital design agency.
+
+The quality benchmark should be Awwwards, CSS Design Awards, FWA, and high-end Framer agency websites.
+
+Every section must feel intentionally art-directed, visually balanced, sophisticated, and professionally executed.
+
+The website must be visually impressive without compromising usability, accessibility, booking conversion, or performance.
+
+---
+
+# 02. BUSINESS INFORMATION
+
+Brand Name:
+MASK & MINGLE LLC
+
+Business Category:
+Mobile Spa Party Experience.
+
+Business Positioning:
+Professional skincare experiences delivered directly to customers.
+
+Founder Background:
+Over 20 years of experience as a Clinical Esthetician.
+
+Brand Mission:
+Encourage self-love, skincare education, confidence, relaxation, and meaningful social connections.
+
+Brand Philosophy:
+Self-care and skincare go hand in hand. Taking time to care for yourself is not a luxury but an essential part of overall well-being.
+
+Business Experience:
+Interactive skincare activities, hands-on self-care experiences, pampering, skincare education, and memorable spa gatherings.
+
+Core Brand Message:
+
+"More Than a Spa Party. It's an Experience."
+
+Supporting Message:
+
+"Where skincare meets fun, relaxation, confidence, and connection."
+
+Do not invent treatments, prices, certifications, package inclusions, testimonials, or business locations.
+
+Use editable content placeholders wherever final business information has not yet been provided.
+
+---
+
+# 03. CREATIVE DIRECTION
+
+Develop an original visual identity specifically for MASK & MINGLE.
+
+The overall direction must be:
+
+- Ultra-premium.
+- Editorial.
+- Minimal yet expressive.
+- Feminine without being childish.
+- Warm and inviting.
+- Sophisticated.
+- Modern.
+- Cinematic.
+- Experiential.
+- Commercially effective.
+
+The design must have visual depth.
+
+Avoid making every section look like a repeated collection of cards.
+
+Use varied compositions, unexpected image placements, layered backgrounds, elegant typography, and refined whitespace.
+
+Create a strong visual rhythm throughout the entire website.
+
+Every section should have its own visual identity while maintaining a consistent design language.
+
+---
+
+# 04. COLOR SYSTEM
+
+Establish a sophisticated luxury skincare palette.
+
+Primary Background:
+Warm Ivory #F7F3ED
+
+Secondary Background:
+Soft Champagne #EEE5D9
+
+Surface Background:
+Porcelain #FCFAF7
+
+Primary Typography:
+Deep Espresso #30241F
+
+Secondary Typography:
+Warm Taupe #81736A
+
+Accent Color:
+Muted Rose #B88C85
+
+Secondary Accent:
+Champagne Gold #B49A75
+
+Glass Surface:
+White with approximately 35–55% transparency.
+
+Glass Border:
+Subtle translucent white.
+
+Dark Section:
+Deep Espresso #29211E.
+
+Text on Dark:
+Warm Ivory #F7F3ED.
+
+Maintain excellent contrast and readability.
+
+Do not use:
+- Excessive bright pink.
+- Neon colors.
+- Generic purple gradients.
+- Harsh red.
+- Excessive gold borders.
+- Heavy black backgrounds throughout the website.
+
+Use the dark espresso color selectively for contrast and visual storytelling.
+
+---
+
+# 05. TYPOGRAPHY SYSTEM
+
+Create an editorial typography system.
+
+Display Headings:
+Cormorant Garamond or an equally sophisticated editorial serif.
+
+Alternative:
+Instrument Serif.
+
+Body Typography:
+Manrope, Inter, or Sora.
+
+Navigation:
+Manrope Medium.
+
+Buttons:
+Manrope Medium.
+
+Large Hero Headlines:
+Use elegant serif typography with carefully controlled line breaks.
+
+Typography should feel expensive and editorial.
+
+Use:
+- Large display headlines.
+- Elegant italic serif emphasis.
+- Refined letter spacing.
+- Controlled line lengths.
+- Generous line height.
+- Strong heading hierarchy.
+
+Avoid:
+- Excessive uppercase text.
+- Extremely bold headings everywhere.
+- Decorative script fonts.
+- Random font combinations.
+- Tiny unreadable typography.
+
+Do not use all-caps typography for every heading.
+
+---
+
+# 06. LIQUID GLASS DESIGN SYSTEM
+
+Liquid Glass must be a signature visual feature of the website.
+
+However, do not apply glass effects indiscriminately.
+
+Use glass where it enhances the experience.
+
+Create a sophisticated Liquid Glass interface inspired by modern premium operating system interfaces and high-end digital product design.
+
+Glass surfaces should feature:
+
+- Realistic backdrop blur.
+- Subtle translucent surfaces.
+- Fine white borders.
+- Soft environmental reflections.
+- Gentle light refraction effects.
+- Restrained shadows.
+- Layered transparency.
+- Smooth transitions.
+- Delicate highlight gradients.
+
+Suggested glass treatment:
+
+Background:
+rgba(255,255,255,0.42)
+
+Backdrop Filter:
+blur(22px) saturate(150%)
+
+Border:
+1px solid rgba(255,255,255,0.58)
+
+Shadow:
+0 12px 40px rgba(55,38,28,0.07)
+
+Use these as starting values, not mandatory universal styles.
+
+Create several variations:
+
+A. Navigation Glass
+A floating translucent navigation surface.
+
+B. Booking Glass
+A floating booking action panel.
+
+C. Information Glass
+Small overlay panels for selected experience information.
+
+D. Image Glass
+Subtle glass labels placed over photography.
+
+E. Interaction Glass
+Refined hover surfaces and interactive controls.
+
+Do not make glass surfaces too transparent to read.
+
+Do not use excessive blur.
+
+Do not create a futuristic blue or purple glass aesthetic.
+
+The final result should feel warm, luxurious, organic, and elegant.
+
+---
+
+# 07. ICONOGRAPHY SYSTEM — IMPORTANT
+
+Do not use generic arrow icons as the primary icon system.
+
+Avoid:
+- Right arrow icons.
+- Arrow-up-right icons.
+- Repeated chevron icons.
+- Generic arrow circles.
+- Random Unicode symbols.
+- Emoji as interface icons.
+- Inconsistent icon libraries.
+
+Use a custom cohesive SVG icon system.
+
+Icon inspiration:
+Luxury skincare packaging, boutique hospitality, modern wellness, and editorial brand identities.
+
+Create custom thin-line icons with:
+- Consistent stroke width.
+- Rounded joins.
+- Elegant proportions.
+- Balanced negative space.
+- Minimal detailing.
+- Consistent visual dimensions.
+
+Recommended icons:
+
+1. Facial skincare.
+2. Beauty mask.
+3. Relaxation.
+4. Self-care.
+5. Calendar.
+6. Clock.
+7. Location.
+8. Group gathering.
+9. Guest count.
+10. Booking confirmation.
+11. Payment.
+12. Secure checkout.
+13. Camera.
+14. Video.
+15. Email.
+16. Phone.
+17. Instagram.
+18. Skin education.
+19. Gift experience.
+20. Founder story.
+
+Use Lucide icons only when they are visually suitable.
+
+For the main navigation, use typography rather than icons.
+
+For booking interactions, use elegant calendar and clock symbols.
+
+For social media, use recognizable official brand marks.
+
+Do not place decorative icons beside every heading.
+
+Iconography should support the content, never overpower it.
+
+---
+
+# 08. WEBSITE NAVIGATION
+
+Build a sophisticated floating navigation bar.
+
+Desktop Navigation:
+
+Logo: MASK & MINGLE
+
+Navigation:
+Home
+The Experience
+Our Services
+About
+Gallery
+Contact
+
+Primary CTA:
+BOOK YOUR EXPERIENCE
+
+Navigation Behavior:
+
+- Transparent navigation over the hero.
+- Elegant transition into a translucent glass surface on scroll.
+- Subtle backdrop blur.
+- Smooth color transitions.
+- Refined active navigation states.
+- Sticky positioning.
+- Responsive mobile navigation.
+- No excessive borders.
+- No oversized navigation height.
+
+The navigation should feel like a luxury editorial interface.
+
+Mobile Navigation:
+
+Use a refined menu panel.
+
+The menu should open with a smooth transition.
+
+Use clear typography and spacious touch targets.
+
+Include a visible booking CTA.
+
+Do not use a generic full-screen navigation template.
+
+---
+
+# 09. HERO SECTION — SIGNATURE EXPERIENCE
+
+The hero is the most important visual section.
+
+Create a cinematic, immersive, full-width opening experience.
+
+Desktop height:
+Approximately 90–100vh.
+
+Use a high-quality editorial photograph showing a sophisticated skincare experience.
+
+Photography direction:
+
+A beautifully styled skincare gathering with women enjoying a self-care experience.
+
+Possible visual elements:
+- Premium facial masks.
+- Elegant towels.
+- Skincare products.
+- Natural skin textures.
+- Soft sunlight.
+- Champagne-toned details.
+- Relaxed expressions.
+- Beautiful spa arrangements.
+
+The imagery must look authentic and commercially photographed.
+
+Do not use cartoon illustrations.
+
+Do not use cheap stock photography.
+
+Do not use obvious AI-generated faces.
+
+Composition:
+
+Large cinematic image covering the majority of the hero.
+
+Place the headline strategically without obstructing important photography.
+
+Use an elegant editorial headline.
+
+Main Headline:
+
+"Your Moment.
+Your Glow.
+Your Experience."
+
+Supporting Copy:
+
+"An elevated mobile spa experience where skincare, self-care, and meaningful moments come together."
+
+Primary CTA:
+
+EXPLORE THE EXPERIENCE
+
+Secondary CTA:
+
+BOOK YOUR SPA PARTY
+
+Include a small floating Liquid Glass information panel.
+
+Panel Content:
+
+"20+ Years of Skincare Experience"
+
+Include a subtle scroll indicator using a custom circular or vertical visual treatment.
+
+Do not use a large arrow.
+
+Hero Animation:
+
+- Smooth initial image reveal.
+- Gentle cinematic zoom.
+- Text fade and rise.
+- Subtle image parallax.
+- Refined staggered entrance.
+- Smooth navigation appearance.
+
+Keep animations controlled and elegant.
+
+Do not make the hero visually cluttered.
+
+---
+
+# 10. INTRODUCTION / BRAND STATEMENT
+
+Create an elegant editorial introduction immediately after the hero.
+
+Background:
+Warm Ivory.
+
+Use generous vertical spacing.
+
+Headline:
+
+"Self-Care Is Better When Shared."
+
+Supporting Content:
+
+"MASK & MINGLE brings skincare, confidence, and connection together through thoughtfully curated mobile spa experiences."
+
+Highlight important words using elegant serif italic typography.
+
+Composition:
+
+Asymmetric text layout.
+
+A large editorial image on one side.
+
+A short descriptive paragraph on the other.
+
+Use a subtle decorative background detail.
+
+Add a small brand signature.
+
+Do not use generic three-column cards.
+
+This section should feel like a premium magazine introduction.
+
+---
+
+# 11. BRAND EXPERIENCE SECTION
+
+Create a visually engaging section introducing the MASK & MINGLE experience.
+
+Section Heading:
+
+"More Than a Spa Party."
+
+Supporting Text:
+
+"It's a chance to pause, reconnect, learn something new, and enjoy the beauty of taking care of yourself."
+
+Present four experience pillars:
+
+01. Skincare Education
+
+Encourage guests to understand their skin and learn practical skincare techniques.
+
+02. Relaxation
+
+Create an environment where guests can unwind and enjoy a moment of personal care.
+
+03. Connection
+
+Bring friends and loved ones together through shared experiences.
+
+04. Confidence
+
+Celebrate healthy skincare habits and feeling comfortable in your own skin.
+
+Design:
+
+Use large editorial typography.
+
+Use four individually art-directed content compositions.
+
+Each experience pillar should have a unique image or custom illustration.
+
+Do not use generic numbered service cards.
+
+Numbers may be used subtly as editorial details but must not become oversized decorative labels.
+
+Use custom line illustrations and image overlays.
+
+---
+
+# 12. THE EXPERIENCE — HOW IT WORKS
+
+Create an elegant step-by-step explanation.
+
+Section Heading:
+
+"Your Experience, Beautifully Curated."
+
+Step 1:
+Choose Your Experience.
+
+Allow customers to explore available spa party experiences.
+
+Step 2:
+Make It Yours.
+
+Allow customers to select relevant options, guest counts, and available add-ons.
+
+Only show options confirmed by the business.
+
+Step 3:
+Reserve Your Date.
+
+Customers select a preferred available date and time.
+
+Step 4:
+Enjoy the Moment.
+
+The mobile spa experience comes directly to the selected location, subject to the business's confirmed service area.
+
+Design Direction:
+
+Use an elegant vertical or horizontal storytelling layout.
+
+Use photographs connected through subtle visual transitions.
+
+Avoid ordinary process cards.
+
+Use subtle scroll-based reveals.
+
+Mobile layout should become a clean vertical sequence.
+
+---
+
+# 13. SERVICES & SPA EXPERIENCES
+
+Create a premium services section.
+
+Heading:
+
+"Discover Your Spa Experience."
+
+Supporting Text:
+
+"Thoughtfully designed experiences that make self-care something to look forward to."
+
+Create flexible service entries.
+
+Potential categories:
+
+- Private Spa Parties.
+- Group Skincare Experiences.
+- Signature Facial Experiences.
+- Skincare Education Sessions.
+- Special Occasion Experiences.
+- Custom Spa Gatherings.
+
+IMPORTANT:
+
+These are proposed content categories, not confirmed business offerings.
+
+Make each service editable through the CMS.
+
+Each service should support:
+
+- Service title.
+- Description.
+- Featured image.
+- Gallery images.
+- Duration.
+- Starting price.
+- Guest capacity.
+- Included features.
+- Optional add-ons.
+- Booking availability.
+- Booking CTA.
+
+Do not invent final prices or durations.
+
+Use placeholders until supplied by the business owner.
+
+Visual Layout:
+
+Use oversized image-led service compositions.
+
+Alternate image placement between sections.
+
+Use editorial typography.
+
+Avoid repetitive small cards.
+
+Use soft rounded corners only where appropriate.
+
+Add refined hover image transitions.
+
+---
+
+# 14. SPA PARTY PACKAGES
+
+Create a visually distinctive package presentation.
+
+Heading:
+
+"Find Your Perfect Gathering."
+
+Provide a flexible package structure.
+
+Possible package labels:
+
+The Intimate Gathering.
+The Signature Experience.
+The Grand Celebration.
+
+These are temporary naming concepts and must be editable.
+
+Each package should display:
+
+- Package title.
+- Short description.
+- Price or starting price.
+- Minimum guest count.
+- Maximum guest count.
+- Duration.
+- Included services.
+- Optional enhancements.
+- Deposit requirement.
+- Booking CTA.
+
+Do not invent package prices.
+
+Do not invent guest minimums.
+
+Do not imply that packages are available until confirmed.
+
+Design each package as a premium editorial composition.
+
+One package may receive a subtle visual highlight.
+
+Avoid oversized colored badges.
+
+Package cards should have carefully designed typography and elegant spacing.
+
+---
+
+# 15. INTERACTIVE EXPERIENCE DISCOVERY
+
+Create an elegant experience discovery interface.
+
+Customers should be able to explore available options.
+
+Possible filters:
+
+- Occasion.
+- Guest count.
+- Experience type.
+- Preferred date.
+
+Only show filters supported by the actual business configuration.
+
+Use a refined interface.
+
+Use smooth transitions between selections.
+
+Do not overload the screen with dropdowns.
+
+Present results with large photographs and clear descriptions.
+
+Every selection should be understandable on mobile.
+
+---
+
+# 16. BOOKING SYSTEM — CORE FUNCTIONALITY
+
+Booking is one of the most important parts of this website.
+
+Build a complete booking experience.
+
+Do not create a decorative booking form that does nothing.
+
+The booking process should support:
+
+1. Experience selection.
+2. Package selection.
+3. Date selection.
+4. Available time selection.
+5. Guest count.
+6. Customer details.
+7. Service location.
+8. Optional add-ons.
+9. Price calculation.
+10. Booking review.
+11. Payment.
+12. Confirmation.
+
+Customer Fields:
+
+Full Name.
+Email Address.
+Phone Number.
+Preferred Service.
+Selected Package.
+Preferred Date.
+Preferred Time.
+Number of Guests.
+Event Address.
+Additional Notes.
+
+Booking Rules:
+
+- Display only available dates.
+- Prevent conflicting reservations.
+- Validate all required information.
+- Clearly display the total.
+- Display deposit and remaining balance separately.
+- Do not permit duplicate submissions.
+- Send a booking confirmation.
+- Send an admin notification.
+- Provide a clear booking reference.
+
+Create a professional multi-step booking interface.
+
+Progress indicator should use elegant typography and subtle visual feedback.
+
+Do not use large arrows for navigation.
+
+Use descriptive buttons such as:
+
+CONTINUE TO DETAILS
+REVIEW YOUR BOOKING
+SECURE YOUR RESERVATION
+
+All booking data must be stored securely.
+
+---
+
+# 17. ONLINE PAYMENTS
+
+Integrate a reliable payment gateway.
+
+Preferred options:
+
+- Stripe.
+- Square.
+
+Choose based on the client's country, merchant eligibility, and preferred business account.
+
+Support configurable payment options:
+
+- Full payment.
+- Booking deposit.
+- Remaining balance.
+- Optional payment links where appropriate.
+
+Payment Requirements:
+
+- Secure checkout.
+- Server-side payment verification.
+- Transaction records.
+- Payment status.
+- Booking reference.
+- Confirmation email.
+- Refund and cancellation policy display.
+
+Never expose secret payment keys in frontend code.
+
+Never mark a booking as paid based only on a browser-side success message.
+
+Verify transactions using the payment provider's server-side confirmation or webhook mechanism.
+
+If payment integration credentials are not available, build the integration-ready interface and clearly mark it as awaiting configuration.
+
+Do not claim that real payments work until the gateway has been configured and tested.
+
+---
+
+# 18. FLOATING BOOKING EXPERIENCE
+
+Create a refined floating booking element.
+
+On desktop:
+
+A small translucent glass booking panel may appear near the lower edge of the screen.
+
+Content:
+
+"Ready for Your Moment?"
+
+Button:
+
+BOOK YOUR EXPERIENCE
+
+On mobile:
+
+Use a compact fixed booking CTA.
+
+It must not block important content.
+
+Use subtle entrance and exit transitions.
+
+Do not use an oversized bright button.
+
+Do not use arrow icons.
+
+The CTA should feel like part of the design system.
+
+---
+
+# 19. FOUNDER / ABOUT SECTION
+
+Create a deeply personal and premium founder story section.
+
+Heading:
+
+"Passion Behind Every Experience."
+
+Use the founder's real portrait when supplied.
+
+Do not invent a founder name.
+
+Content:
+
+"With over 20 years of experience as a Clinical Esthetician, I have developed a deep passion for skincare, beauty, and helping others feel confident in their own skin."
+
+Continue with the supplied business story.
+
+Emphasize:
+
+- 20+ years of experience.
+- Professional skincare knowledge.
+- Skincare education.
+- Healthy, radiant skin.
+- Self-care.
+- Confidence.
+- Meaningful experiences.
+
+Design:
+
+Large portrait photograph.
+
+Elegant editorial text.
+
+Warm background.
+
+Beautiful quotation treatment.
+
+Subtle decorative typography.
+
+Do not create a generic corporate About page.
+
+The founder should feel approachable, experienced, and trustworthy.
+
+Do not invent professional credentials beyond the supplied information.
+
+---
+
+# 20. GALLERY — VISUAL STORYTELLING
+
+Create an immersive gallery.
+
+Heading:
+
+"Moments Worth Remembering."
+
+Use an elegant asymmetric masonry composition.
+
+Gallery content categories:
+
+- Spa Experiences.
+- Skincare Moments.
+- Group Gatherings.
+- Products & Details.
+- Behind the Scenes.
+
+Support both photography and video.
+
+Features:
+
+- Smooth image hover effects.
+- Premium lightbox.
+- Video playback.
+- Category filters.
+- Responsive image grids.
+- Lazy loading.
+
+Do not use repetitive square thumbnails.
+
+Mix landscape, portrait, and editorial aspect ratios.
+
+Use high-resolution imagery.
+
+Ensure mobile gallery browsing is comfortable.
+
+Do not autoplay audio.
+
+---
+
+# 21. SKINCARE EDUCATION SECTION
+
+Create a premium educational section.
+
+Heading:
+
+"Knowledge Is Part of the Glow."
+
+Supporting Copy:
+
+"Understanding your skin is an important part of building healthy, confident skincare habits."
+
+Content categories:
+
+- Skincare Basics.
+- Self-Care Rituals.
+- Healthy Skin Habits.
+- Product Knowledge.
+- Educational Tips.
+
+Build this as a scalable CMS-driven section.
+
+Each article should support:
+
+- Featured image.
+- Title.
+- Short description.
+- Reading time.
+- Article content.
+
+Do not provide medical diagnosis or make unsupported treatment claims.
+
+Use professional, approachable language.
+
+---
+
+# 22. TESTIMONIALS & SOCIAL PROOF
+
+Create an elegant testimonial section.
+
+Heading:
+
+"Beautiful Moments. Meaningful Connections."
+
+Only use real testimonials provided by the client.
+
+Each testimonial can include:
+
+- Customer name.
+- Verified testimonial text.
+- Experience type.
+- Optional photograph.
+- Review source.
+
+Design:
+
+Editorial quote layout.
+
+Elegant serif quotation styling.
+
+Subtle transitions.
+
+Do not invent reviews or customer identities.
+
+If reviews are not yet available, display a neutral placeholder in the backend and do not publish fabricated testimonials.
+
+---
+
+# 23. FAQ SECTION
+
+Create a refined FAQ accordion.
+
+Suggested questions:
+
+1. What is a mobile spa party?
+2. Where do you provide services?
+3. How many guests can participate?
+4. How do I reserve an experience?
+5. Is a deposit required?
+6. What should guests prepare?
+7. Can I customize an experience?
+8. What is the cancellation policy?
+9. What payment methods are accepted?
+10. How far in advance should I book?
+
+All answers must be editable.
+
+Do not invent policies.
+
+Use subtle accordion animations.
+
+Do not use large arrow icons.
+
+Use elegant plus/minus indicators or understated custom controls.
+
+---
+
+# 24. CONTACT SECTION
+
+Create a visually distinctive contact experience.
+
+Heading:
+
+"Let's Create Something Beautiful."
+
+Supporting Text:
+
+"Have an occasion in mind? We'd love to hear about it."
+
+Contact form:
+
+- Name.
+- Email.
+- Phone.
+- Occasion.
+- Number of Guests.
+- Preferred Date.
+- Message.
+
+Add:
+
+- Business email.
+- Phone, if provided.
+- Instagram.
+- Service area.
+- Response expectations, once confirmed.
+
+Create a professional form success state.
+
+Validate fields.
+
+Add spam protection.
+
+Send submissions to the configured business email.
+
+Do not invent contact information.
+
+---
+
+# 25. FINAL CALL TO ACTION
+
+Create a memorable closing section.
+
+Background:
+Deep Espresso.
+
+Use an oversized editorial serif heading.
+
+Main Headline:
+
+"Make Room for a Little More You."
+
+Supporting Copy:
+
+"Gather your favorite people, enjoy a moment of self-care, and experience skincare in a whole new way."
+
+Primary CTA:
+
+RESERVE YOUR EXPERIENCE
+
+Use elegant photographic details.
+
+Create subtle lighting and layered composition.
+
+The section should feel emotional and memorable.
+
+Do not use excessive decorative elements.
+
+---
+
+# 26. FOOTER DESIGN
+
+Create a refined premium footer.
+
+Include:
+
+MASK & MINGLE logo.
+
+Short brand description.
+
+Navigation links.
+
+Experience links.
+
+Contact information.
+
+Instagram link.
+
+Booking CTA.
+
+Privacy Policy.
+
+Terms & Conditions.
+
+Cancellation Policy.
+
+Copyright information.
+
+Use a warm dark background.
+
+Use carefully controlled typography.
+
+Avoid a generic four-column corporate footer.
+
+Include a subtle brand signature.
+
+---
+
+# 27. ADVANCED ANIMATION SYSTEM
+
+Use Framer Motion or GSAP where appropriate.
+
+The animation language should be smooth and deliberate.
+
+Required animation concepts:
+
+1. Cinematic hero image reveal.
+2. Text mask reveal.
+3. Smooth section entrance.
+4. Staggered editorial typography.
+5. Image parallax.
+6. Subtle image scale on hover.
+7. Glass navigation transition.
+8. Soft card elevation.
+9. Gallery image transitions.
+10. Smooth accordion opening.
+11. Booking step transitions.
+12. Page transition effects where practical.
+13. Elegant mobile menu animation.
+14. Subtle background movement.
+15. Scroll-triggered visual storytelling.
+
+Motion Rules:
+
+- Use restrained durations.
+- Avoid excessive bounce effects.
+- Avoid constant animation.
+- Avoid distracting moving backgrounds.
+- Respect reduced-motion settings.
+- Keep mobile animations lightweight.
+- Ensure content remains accessible without animation.
+
+Do not animate every element.
+
+Prioritize meaningful interactions.
+
+---
+
+# 28. MICRO-INTERACTIONS
+
+Create premium interface details.
+
+Button interactions:
+
+- Soft background transition.
+- Subtle surface highlight.
+- Small elevation change.
+- Clear focus state.
+
+Image interactions:
+
+- Controlled zoom.
+- Smooth clipping transitions.
+- Subtle overlay changes.
+
+Navigation interactions:
+
+- Elegant active state.
+- Refined underline or opacity transition.
+
+Form interactions:
+
+- Clear validation.
+- Smooth focus treatment.
+- Helpful error messages.
+
+Glass interactions:
+
+- Subtle lighting shifts.
+- Refined border highlights.
+- No excessive glowing effects.
+
+Do not use arrow icons as button decoration.
+
+---
+
+# 29. RESPONSIVE DESIGN
+
+The entire website must be genuinely responsive.
+
+Desktop:
+1440px and above.
+
+Laptop:
+1024px to 1439px.
+
+Tablet:
+768px to 1023px.
+
+Mobile:
+320px to 767px.
+
+Mobile Requirements:
+
+- Proper navigation.
+- Comfortable text sizes.
+- No horizontal scrolling.
+- Full-width booking interactions.
+- Optimized image crops.
+- Accessible touch targets.
+- Readable glass panels.
+- Simplified animations.
+- Proper section spacing.
+
+Do not simply shrink desktop layouts.
+
+Create intentional mobile compositions.
+
+Every section must look designed specifically for mobile.
+
+---
+
+# 30. ACCESSIBILITY
+
+Follow WCAG accessibility principles.
+
+Implement:
+
+- Semantic HTML.
+- Accessible navigation.
+- Keyboard support.
+- Visible focus states.
+- Accessible forms.
+- Descriptive labels.
+- Proper image alt text.
+- Sufficient contrast.
+- Reduced motion support.
+- Accessible modal and accordion behavior.
+
+Do not rely on color alone to communicate status.
+
+Ensure booking works with keyboard navigation.
+
+---
+
+# 31. PERFORMANCE
+
+The website must be optimized.
+
+Requirements:
+
+- Responsive images.
+- WebP or AVIF where appropriate.
+- Lazy loading.
+- Optimized fonts.
+- Minified CSS and JavaScript.
+- Avoid unnecessary libraries.
+- Avoid excessive video backgrounds.
+- Optimize animation performance.
+- Avoid layout shifts.
+- Maintain fast mobile performance.
+
+Aim for strong Core Web Vitals and excellent Lighthouse performance.
+
+Do not sacrifice performance for decorative effects.
+
+---
+
+# 32. SEO AND LOCAL DISCOVERABILITY
+
+Implement proper SEO foundations.
+
+Homepage title:
+
+MASK & MINGLE | Luxury Mobile Spa Party Experiences
+
+Meta description:
+
+Discover MASK & MINGLE, an elevated mobile spa experience bringing skincare, self-care, relaxation, and meaningful gatherings together.
+
+Create:
+
+- Unique page titles.
+- Meta descriptions.
+- Heading hierarchy.
+- Image alt text.
+- Open Graph metadata.
+- XML sitemap.
+- Robots.txt.
+- Canonical URLs.
+- LocalBusiness or relevant structured data when accurate.
+- Organization information.
+- Service schema where appropriate.
+
+Do not add fabricated business addresses or ratings.
+
+Build location pages only for confirmed service areas.
+
+---
+
+# 33. WORDPRESS DEVELOPMENT REQUIREMENTS
+
+Implement using WordPress with Elementor Pro compatibility.
+
+Use a clean, maintainable architecture.
+
+Recommended components:
+
+- Elementor Pro.
+- WooCommerce where suitable for payment and checkout.
+- A reliable booking plugin or custom booking integration.
+- Custom CSS.
+- Custom JavaScript.
+- PHP where necessary.
+
+Build reusable components.
+
+Create a consistent global design system.
+
+Use unique class namespaces.
+
+Suggested prefix:
+
+mm-
+
+Examples:
+
+.mm-header
+.mm-hero
+.mm-experience
+.mm-services
+.mm-packages
+.mm-booking
+.mm-founder
+.mm-gallery
+.mm-contact
+.mm-footer
+
+Do not use broad global CSS selectors that could damage other website elements.
+
+Do not override unrelated Elementor or WooCommerce styles.
+
+All custom code must be properly scoped.
+
+Keep CSS, JavaScript, and PHP organized.
+
+Do not place secret API credentials inside HTML widgets or frontend scripts.
+
+---
+
+# 34. CMS AND CONTENT MANAGEMENT
+
+The website owner must be able to manage:
+
+- Services.
+- Packages.
+- Pricing.
+- Gallery.
+- Videos.
+- Testimonials.
+- FAQs.
+- Blog posts.
+- Booking availability.
+- Booking records.
+
+Provide clear editing controls.
+
+Use dynamic content where possible.
+
+Do not hardcode every content section.
+
+---
+
+# 35. FUNCTIONAL TESTING
+
+Before delivery, verify:
+
+- Navigation links.
+- Mobile menu.
+- Booking form.
+- Date selection.
+- Time availability.
+- Guest count.
+- Price calculation.
+- Payment processing.
+- Confirmation messages.
+- Email notifications.
+- Gallery.
+- Video playback.
+- Contact form.
+- Responsive layouts.
+- Accessibility.
+- Browser compatibility.
+
+Test booking conflicts.
+
+Test incomplete forms.
+
+Test failed payments.
+
+Test successful payments.
+
+Test mobile checkout.
+
+Do not present a non-functional demo as a completed booking system.
+
+---
+
+# 36. STRICT DESIGN RESTRICTIONS
+
+Absolutely avoid:
+
+- Generic AI-generated website layouts.
+- Basic salon templates.
+- Repetitive card grids.
+- Excessive rounded cards.
+- Generic gradient backgrounds.
+- Bright pink beauty aesthetics.
+- Unnecessary floating circles.
+- Random decorative shapes.
+- Generic arrow icon systems.
+- Emoji icons.
+- Excessive glass effects.
+- Poorly readable transparent surfaces.
+- Overloaded animations.
+- Unnecessary counters.
+- Fake reviews.
+- Fake statistics.
+- Invented prices.
+- Fake booking availability.
+- Unverified payment claims.
+- Placeholder content on the published website.
+
+Never hide text.
+
+Never crop important content.
+
+Never allow horizontal scrolling.
+
+Never compromise the mobile experience.
+
+---
+
+# 37. FINAL QUALITY STANDARD
+
+The finished website should look like a custom luxury brand website created by an award-winning creative agency.
+
+The first screen must immediately establish brand identity.
+
+The visitor should understand:
+
+1. What MASK & MINGLE offers.
+2. Why the experience is different.
+3. What kind of spa gatherings are available.
+4. Why the founder's experience matters.
+5. How to reserve an experience.
+
+The visual experience must be memorable.
+
+The booking experience must be straightforward.
+
+The brand must feel authentic.
+
+The content must be trustworthy.
+
+The website must be commercially ready once the business information and integrations are supplied.
+
+---
+
+# 38. FINAL DELIVERY INSTRUCTION
+
+Do not deliver only a visual mockup.
+
+Build the complete website experience.
+
+Start with the design system and global components.
+
+Then implement the homepage from top to bottom.
+
+Ensure every section is complete.
+
+Use high-quality editorial photography.
+
+Use custom SVG icons.
+
+Implement the Liquid Glass system carefully.
+
+Implement responsive behavior.
+
+Implement real booking and payment integrations where credentials and business rules are available.
+
+Use clear placeholders for information awaiting client approval.
+
+Finally, review the entire website as a professional creative director, UX designer, frontend engineer, and conversion specialist.
+
+The final experience should be luxurious, elegant, cinematic, modern, responsive, and distinctly recognizable as MASK & MINGLE.
+
+**Creative benchmark: Awwwards-level visual quality with the usability of a premium commercial booking platform.**

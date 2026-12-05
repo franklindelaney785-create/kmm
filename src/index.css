@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --mm-noir: #0E0C0D;
+    --mm-obsidian: #161315;
+    --mm-pearl: #F5F1EC;
+    --mm-stone: #ECE5DD;
+    --mm-ink: #151214;
+    --mm-ivory: #FAF7F3;
+    --mm-muted-dark: #B0A7AB;
+    --mm-muted-light: #625B5F;
+    --mm-rose: #A63A63;
+    --mm-rose-bright: #D87898;
+    --mm-champagne: #DFC7A7;
+    --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--mm-noir);
+    color: var(--mm-ivory);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+/* Bespoke Framer Dark Atelier & Warm Silk Plaster Glass Surfaces */
+.mm-glass-obsidian {
+  background: rgba(16, 13, 15, 0.82);
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.42);
+}
+
+.mm-glass-pearl {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(20px) saturate(135%);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+  border: 1px solid rgba(21, 18, 20, 0.06);
+  box-shadow: 0 20px 48px rgba(17, 15, 16, 0.06);
+}
+
+.mm-glass-tag {
+  background: rgba(14, 12, 13, 0.78);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
